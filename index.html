@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مختبر حمولة المسيّرة واتزان مركز الثقل | Drone Payload &amp; CG Balance Lab — المبرمج مرتضى</title>
-<meta name="description" content="Real drone payload and center-of-gravity balance lab: component masses, CG, motor load distribution, inertia, thrust-to-weight and MTOW margin. By Programmer Mortada / المبرمج مرتضى">
+<title>مختبر حمولة المسيّرة واتزان مركز الثقل | Drone Payload &amp; CG Balance Lab — المطور مرتضى</title>
+<meta name="description" content="Real drone payload and center-of-gravity balance lab: component masses, CG, motor load distribution, inertia, thrust-to-weight and MTOW margin. By Developer Mortada / المطور مرتضى">
 <style>
 :root{--bg:#0a0f1e;--glass:rgba(24,32,64,.72);--glass2:rgba(38,28,72,.55);--line:rgba(167,139,250,.28);--txt:#eef2ff;--mut:#a5b4d4;--acc:#a78bfa;--acc2:#f472b6;--ok:#34d399;--warn:#fbbf24}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -60,7 +60,7 @@ footer{text-align:center;color:var(--mut);line-height:2;padding:24px;border-top:
     <span class="badge" data-i="badge"></span>
     <h1 data-i="title"></h1>
     <p class="sub" data-i="subtitle"></p>
-    <p><strong>المبرمج مرتضى / Programmer Mortada</strong></p>
+    <p><strong>المطور مرتضى / Developer Mortada</strong></p>
   </div>
   <div style="text-align:center">
     <svg class="droneIcon floaty" viewBox="0 0 100 100" aria-hidden="true">
@@ -133,7 +133,7 @@ footer{text-align:center;color:var(--mut);line-height:2;padding:24px;border-top:
 </div>
 
 <footer>
-  <div><strong>المبرمج مرتضى / Programmer Mortada</strong></div>
+  <div><strong>المطور مرتضى / Developer Mortada</strong></div>
   <div>Instagram: <a href="https://instagram.com/hd34" target="_blank" rel="noopener">@hd34</a> · <a href="tel:+17633422732">+17633422732</a> · <a href="tel:+447576061496">+447576061496</a></div>
   <div data-i="footerNote"></div>
 </footer>
@@ -388,7 +388,7 @@ function download(name,content,type){const a=document.createElement("a");
   setTimeout(()=>URL.revokeObjectURL(a.href),2000);log(T[lang].exported+" "+name)}
 function exportGuard(){if(!plan||!plan.r.valid){alert(T[lang].warnInvalid);return false}return true}
 $("dlJson").onclick=()=>{if(!exportGuard())return;
-  download("payload-cg-balance.json",JSON.stringify({project:"Drone Payload & CG Balance Lab",by:"Programmer Mortada / المبرمج مرتضى",aircraft:plan.p,components:comps,results:plan.r},null,2),"application/json")};
+  download("payload-cg-balance.json",JSON.stringify({project:"Drone Payload & CG Balance Lab",by:"Developer Mortada / المطور مرتضى",aircraft:plan.p,components:comps,results:plan.r},null,2),"application/json")};
 $("dlCsv").onclick=()=>{if(!exportGuard())return;
   const esc=s=>{let v=String(s);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
   download("payload-cg-components.csv","\ufeffname,mass_g,x_cm,y_cm,z_cm\n"+comps.map(c=>[esc(c.name),c.mass,c.x,c.y,c.z].join(",")).join("\n"),"text/csv")};
@@ -443,8 +443,8 @@ function localAnswer(q){
     return ar?"طائرتك الحية: كتلة "+fmt(r.M,0)+"غ، انحراف CG ‏"+fmt(r.offset,1)+" سم، دفع/وزن "+fmt(r.tw)+"×، دفع تحويم "+fmt(r.hover,0)+"٪ من الأقصى، هامش حمولة "+fmt(r.margin,0)+"غ، زمن طيران تقديري "+fmt(r.timeMin,1)+" دقيقة."
              :"Your live aircraft: mass "+fmt(r.M,0)+"g, CG offset "+fmt(r.offset,1)+"cm, thrust/weight "+fmt(r.tw)+"×, hover thrust "+fmt(r.hover,0)+"% of max, payload margin "+fmt(r.margin,0)+"g, estimated flight time "+fmt(r.timeMin,1)+" min.";
   if(/ما هذا المشروع|what is this project|كيف أستخدم|how do i use|استخدم المشروع|use this project|عن المشروع|about this project/.test(s))
-    return ar?"هذا مختبر حمولة واتزان: أدخل مكونات مسيّرتك وكتلها ومواضعها، وستحسب اللوحة مركز الثقل وأحمال المحركات وعزم القصور وهامش الحمولة فوراً، وترسم منظراً علوياً. زر الموازنة يقترح إزاحة البطارية. صُنع بواسطة المبرمج مرتضى."
-             :"This is a payload & balance lab: enter your drone's components, masses and positions, and the dashboard instantly computes CG, motor loads, inertia and payload margin with a top-view map. The balance button suggests the battery shift. Made by Programmer Mortada.";
+    return ar?"هذا مختبر حمولة واتزان: أدخل مكونات مسيّرتك وكتلها ومواضعها، وستحسب اللوحة مركز الثقل وأحمال المحركات وعزم القصور وهامش الحمولة فوراً، وترسم منظراً علوياً. زر الموازنة يقترح إزاحة البطارية. صُنع بواسطة المطور مرتضى."
+             :"This is a payload & balance lab: enter your drone's components, masses and positions, and the dashboard instantly computes CG, motor loads, inertia and payload margin with a top-view map. The balance button suggests the battery shift. Made by Developer Mortada.";
   return null;
 }
 let sabHistory=[];

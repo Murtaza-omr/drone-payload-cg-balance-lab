@@ -1,10 +1,10 @@
 # مختبر حمولة المسيّرة واتزان مركز الثقل | Drone Payload & Center-of-Gravity Balance Lab
 
-**المبرمج مرتضى / Programmer Mortada** · هندسة طائرات مسيّرة / Drone Engineering
+**المطور مرتضى / Developer Mortada** · هندسة طائرات مسيّرة / Drone Engineering
 
 ▶️ المعاينة / Live preview: https://murtaza-omr.github.io/drone-payload-cg-balance-lab/
 💻 المستودع / Repository: https://github.com/Murtaza-omr/drone-payload-cg-balance-lab
-🌐 منصة المبرمج مرتضى / Mortada Platform: https://murtaza-omr.github.io/
+🌐 منصة المطور مرتضى / Mortada Platform: https://murtaza-omr.github.io/
 
 ## الوصف (عربي)
 أداة حقيقية لاتزان حمولة المسيّرات الرباعية — من نوع أدوات الوزن والاتزان المنتشرة في أمريكا وأوروبا والنادر بالعربية. أدخل مكوناتك الحقيقية (الكتلة بالغرام والموضع X/Y/Z بالسنتيمتر من مركز الدفع) وقيم طائرتك (قاعدة العجلات، MTOW، أقصى دفع للمحرك، طاقة البطارية، قدرة تحويم مقاسة مرجعية)، فيحسب المختبر محلياً بالكامل: مركز الثقل وانحرافه، أحمال المحركات الأربعة عند التحويم بمعادلات العزم، عزم القصور بنموذج الكتل النقطية، نسبة الدفع إلى الوزن، خانق التحويم، هامش الحمولة حتى MTOW، وزمن طيران تقديري بقانون الكتلة^1.5 من قياسك المرجعي — مع لوحة تحكم بارزة من 8 مؤشرات، منظر علوي مرسوم من بياناتك، حلّال موازنة يقترح إزاحة البطارية الدقيقة لتصفير الانحراف، حساسية حمولة، تحذيرات سلامة، حفظ سيناريوهات، وتصدير JSON/CSV. مساعد صابونة AI داخل المشروع يجيب عن أسئلة الاتزان وطائرتك الحالية من بياناتك الحية. ثنائي اللغة عربي RTL / إنجليزي LTR.
@@ -41,4 +41,4 @@ A real quadcopter payload-balance tool — the kind of weight-and-balance tool c
 - Instagram: [@hd34](https://instagram.com/hd34)
 - Phone / WhatsApp: [+17633422732](tel:+17633422732) · [+447576061496](tel:+447576061496)
 
-**المبرمج مرتضى / Programmer Mortada**
+**المطور مرتضى / Developer Mortada**
